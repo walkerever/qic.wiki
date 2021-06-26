@@ -15,7 +15,7 @@ note, if you install it as non-root user, it's placed in ~/.local/bin folder, so
 note 2, by default, qic read output from pipe line or a file specified by -f, so, use `qic -h` for help info. If you just type qic followed by enter, you will find it "hang" there:) 
 
 ```bash
-[yonghang@mtp ~]$ sudo python3 -mpip install qic --upgrade
+[~]$ sudo python3 -mpip install qic --upgrade
 WARNING: Running pip install with root privileges is generally not a good idea. Try `python3 -m pip install --user` instead.
 Collecting qic
   Using cached qic-1.0.9.tar.gz (14 kB)
