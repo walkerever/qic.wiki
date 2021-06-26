@@ -6,11 +6,28 @@ The top reason to write this module is for run -- nothing really fancy to justif
 
 I want some features on both jq and jello side, a tool not as complicated as if introducing a new query language, and open with possibilities to be extended by Python.
 
-support ansi color,\
-support . key binding,\
-support list briefing for huge input,\
-support interactive mode,
+support 👍 
+<ul>
+<li>
+support ansi color
+</li>
+<li>
+support . key binding
+</li>
+<li>
+support list briefing for huge input
+</li>
+<li>
+support interactive mode
+</li>
+<li>
 ...
+</li>
+</ul>
 
+on a linux box\
+![example](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_2.png)
 
+on macbook\
+![interactive mode with keyword promotion](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_interactive_prompt.png)
 
