@@ -67,24 +67,7 @@ optional arguments:
 
 ```
 
-```json
-[~]$ cat ~/Projects/qic/test/s1.json | qic  "_[].{quantity,unit_cost}"  
-[
-  {
-    "quantity": 261,
-    "unit_cost": "$10.47"
-  },
-  {
-    "quantity": 292,
-    "unit_cost": "$8.74"
-  },
-  {
-    "quantity": 211,
-    "unit_cost": "$20.53"
-  }
-]
-```
+![test json content](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_1.png)
 
-
-
+![test query on given json content](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_2.png)
 
