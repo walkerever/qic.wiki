@@ -25,9 +25,5 @@ support interactive mode
 </li>
 </ul>
 
-on a linux box\
+
 ![example](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_2.png)
-
-on macbook\
-![interactive mode with keyword promotion](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_interactive_prompt.png)
-
