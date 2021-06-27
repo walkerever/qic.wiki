@@ -26,4 +26,4 @@ support interactive mode
 </ul>
 
 
-![example](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_2.png)
+[![brief with video](https://github.com/laowangv5/qic/blob/master/doc/images/qic_eg_2.png)](http://www.youtube.com/watch?v=NBARRnsKnbk)
