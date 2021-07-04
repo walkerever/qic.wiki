@@ -20,4 +20,6 @@
 
 [10. Helper Functions](https://github.com/laowangv5/qic/wiki/10.--features-coming-with-helper-functions)
 
+[11. Load ad-hoc modules/functions](https://github.com/walkerever/qic/wiki/11.--load-adhoc-modules-functions)
+
 [FAQ](https://github.com/laowangv5/qic/wiki/FAQ)
